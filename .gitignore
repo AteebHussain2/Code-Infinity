@@ -1,0 +1,29 @@
+
+# Environment variables
+.env
+
+# Node modules
+node_modules/
+
+# Logs
+logs/*.log
+*.log
+
+# Output files
+output/*.json
+output/*.docx
+output/*.html
+
+# API keys and secrets
+*.key
+*.secret
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
